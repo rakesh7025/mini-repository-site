@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickDrop Delivery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🚚 QuickDrop Delivery</h1>
+    <p>Fast. Reliable. Right to your doorstep.</p>
+  </header>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>📦 Parcel Delivery</li>
+      <li>🍔 Food Delivery</li>
+      <li>🛍️ Grocery Delivery</li>
+    </ul>
+  </section>
+
+  <section class="products">
+    <h2>Popular Items</h2>
+    <div class="item">
+      <h3>Veg Burger</h3>
+      <button onclick="orderItem('Veg Burger')">Order Now</button>
+    </div>
+    <div class="item">
+      <h3>Parcel Pickup</h3>
+      <button onclick="orderItem('Parcel Pickup')">Order Now</button>
+    </div>
+    <div class="item">
+      <h3>Fresh Vegetables</h3>
+      <button onclick="orderItem('Fresh Vegetables')">Order Now</button>
+    </div>
+  </section>
+
+  <section id="confirmation">
+    <h2>Order Status</h2>
+    <p id="output">No orders yet.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 QuickDrop Delivery</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
